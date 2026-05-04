@@ -1,3 +1,5 @@
+// ignore_for_file: constant_identifier_names
+
 import 'dart:async';
 
 import 'package:flutter/services.dart';
@@ -18,7 +20,7 @@ class FlutterDnd {
   /// Allow alarm notifications.
   static const int INTERRUPTION_FILTER_ALARMS = 4;
 
-  static const MethodChannel _channel = const MethodChannel('flutter_dnd');
+  static const MethodChannel _channel = MethodChannel('flutter_dnd');
 
   /// Check the application has access to change the DND settings
   static Future<bool?> get isNotificationPolicyAccessGranted async {
